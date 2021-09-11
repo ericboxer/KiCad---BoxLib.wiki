@@ -1,0 +1,1 @@
+This document is meant to serve as to how to create new library components for the KiCAD BoxLib.
