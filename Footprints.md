@@ -1,5 +1,25 @@
 # Footprint specifications
 
+## General Naming conventions
+
+### Generic part naming
+
+Generic and reusable footprints shall use the following syntax
+
+[Part use]-[Package Type]-[Pin count if applicable]-[Legnth in mm]-[Width in mm]-[Height in mm (optional)]
+
+* IC-LQFP-32-7mmX7mm
+
+### Vendor-specific footprints
+
+Parts that are specific to a particular vendor and do not have any alternatives shall use the following syntax
+
+[Part use]-[Special features if applicable]-[Mounting technology]-[Color if applicable]-[Vendor/Manufacturer]-[Series if applicable]-[**M**anufacturer **P**art **N**umber]
+
+* Fuse-Current-PTC-Littelfuse-290l185DR
+* Connector-Header-5pos-PTH-Green-Phoenix-Mini-Combicon-1844249
+
+
 ## IC Components
 
 ### Positioning
@@ -14,7 +34,12 @@ The footprint shall be centered at the 0,0 point.
 Each IC shall have a way of designation pin 1 of the package. 
 * The pad shall have rounded corners
 * There shall be a silkscreen circle to the side.
-    * The circle shall have a radius of 0.1mm
-    * The circle shall have a line thickness of 0.2mm
+    * SMD Packages
+        * The circle shall have a radius of 0.1mm
+        * The circle shall have a line thickness of 0.2mm
+    * PTH Packages
+        * The circle shall have a radius of 0.2mm
+        * The circle shall have a line thickness of 0.4mm
+         
 
 
