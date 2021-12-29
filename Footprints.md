@@ -29,6 +29,10 @@ The footprint shall be centered at the 0,0 point.
 
 ### Silkscreen
 
+#### Variable Pin Names
+
+Some parts may have pins that are multi-use. Each symbol shall have Field Names for those designated pins in the schematic symbol. They shall be referenced in the footprints. PTH parts shall have it exposed on both sides of the board by default.
+
 ### Pin 1 Designation
 
 Each IC shall have a way of designation pin 1 of the package. 
