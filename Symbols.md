@@ -19,7 +19,7 @@ Atomic parts shall have the following syntax
 ## Variable Pin Names
 
 Some symbols and parts may have pins that are multi-use. Each symbol shall have Field Names for those designated pins. The shall be notated on the schematic symbol and shall be referenced in the footprints.
-![alt text][symbolLabelExampleImage]
+![alt text][pinLabelExampleImage]
 
 
-[symbolLabelExampleImage]: https://github.com/ericboxer/KiCad---BoxLib/blob/6.0Update/readme_assests/pinLabelExample.png "Symbol Label Example"
+[pinLabelExampleImage]: https://github.com/ericboxer/KiCad---BoxLib/blob/6.0Update/readme_assests/pinLabelExample.png "Pin Label Example"
